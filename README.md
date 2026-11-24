@@ -1,14 +1,14 @@
-﻿# cerebro-mcp
+# cerebro-mcp
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-Servidor **MCP** (Model Context Protocol) que expÃµe o seu **segundo cÃ©rebro** â€” a pasta de Markdown criada pelo kit [astra-2cerebro](https://github.com/inematds/astra-2cerebro) â€” como ferramentas para qualquer cliente MCP: **Claude Code, Codex, Claude Desktop, n8n, bots** e scripts.
+Servidor **MCP** (Model Context Protocol) que expÃµe o seu **segundo cÃ©rebro** â€” a pasta de Markdown criada pelo kit [astra-2cerebro](https://github.com/linnoff88-dev/astra-2cerebro) â€” como ferramentas para qualquer cliente MCP: **Claude Code, Codex, Claude Desktop, n8n, bots** e scripts.
 
 Um cÃ©rebro. VÃ¡rios clientes. Nenhuma cÃ³pia.
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/cerebro-mcp/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ```
                      â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
@@ -30,7 +30,7 @@ O `cerebro-mcp` resolve isso: sobe um servidor MCP apontado para a pasta e cada 
 Precisa de Node.js 20 ou superior.
 
 ```bash
-git clone https://github.com/inematds/cerebro-mcp.git
+git clone https://github.com/linnoff88-dev/cerebro-mcp.git
 cd cerebro-mcp
 npm install
 npm test                      # 42 testes contra a fixture em test/fixture
@@ -155,10 +155,10 @@ Mais em [docs/faq.md](docs/faq.md).
 
 ## CrÃ©ditos e licenÃ§a
 
-ConstruÃ­do para o kit **[astra-2cerebro](https://github.com/inematds/astra-2cerebro)** â€” a estrutura de pastas, o formato das decisÃµes, rotinas, conexÃµes e wiki vÃªm de lÃ¡. Usa o SDK oficial `@modelcontextprotocol/sdk`.
+ConstruÃ­do para o kit **[astra-2cerebro](https://github.com/linnoff88-dev/astra-2cerebro)** â€” a estrutura de pastas, o formato das decisÃµes, rotinas, conexÃµes e wiki vÃªm de lÃ¡. Usa o SDK oficial `@modelcontextprotocol/sdk`.
 
-MIT â€” Copyright (c) 2026 inematds.
+MIT â€” Copyright (c) 2026 linnoff88-dev.
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
