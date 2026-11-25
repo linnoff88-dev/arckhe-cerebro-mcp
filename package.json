@@ -1,7 +1,7 @@
-﻿{
+?{
   "name": "cerebro-mcp",
   "version": "1.0.0",
-  "description": "Servidor MCP que expÃµe um segundo cÃ©rebro (pasta Markdown do kit astra-2cerebro) como ferramentas para Claude Code, Codex, Claude Desktop, n8n e bots.",
+  "description": "Servidor MCP que expõe um segundo cérebro (pasta Markdown do kit astra-2cerebro) como ferramentas para Claude Code, Codex, Claude Desktop, n8n e bots.",
   "type": "module",
   "license": "MIT",
   "author": "linnoff88-dev",

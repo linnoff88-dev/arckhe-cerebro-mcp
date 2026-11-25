@@ -1,6 +1,6 @@
-# Exemplos de integração (modo HTTP)
+# Exemplos de integraçêo (modo HTTP)
 
-Para clientes que não falam stdio — n8n, bots, um site local — suba o servidor em HTTP:
+Para clientes que nêo falam stdio — n8n, bots, um site local — suba o servidor em HTTP:
 
 ```bash
 CEREBRO_DIR=/home/voce/meu-cerebro node /home/voce/cerebro-mcp/bin/cerebro-mcp.mjs --http 3333
@@ -14,7 +14,7 @@ O que todo exemplo abaixo precisa saber (verificado com `npm run teste:http`):
 | Endpoint | `POST http://127.0.0.1:3333/mcp` |
 | Cabeçalhos | `Content-Type: application/json` e **`Accept: application/json, text/event-stream`** (sem o segundo, resposta `406`) |
 | Corpo | JSON-RPC 2.0: `{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"...","arguments":{...}}}` |
-| Sessão | nenhuma — `tools/list` e `tools/call` funcionam **sem** `initialize` antes |
+| Sessêo | nenhuma — `tools/list` e `tools/call` funcionam **sem** `initialize` antes |
 | Resposta | JSON simples: `{"jsonrpc":"2.0","id":1,"result":{"content":[{"type":"text","text":"..."}]}}` |
 | Saúde | `GET http://127.0.0.1:3333/saude` → `{"ok":true,...}` |
 
@@ -67,13 +67,13 @@ Um fluxo "pergunta → resposta com contexto do cérebro":
 4. **Nó de IA** (o modelo que você usa no n8n) com o prompt: "Contexto do cérebro:\n{{ texto }}\n\nPergunta: {{ pergunta }}".
 5. **Responder** ao canal de origem.
 
-Para registrar uma decisão a partir do n8n, suba o servidor com `--escrita` e chame `cerebro_registrar_decisao` com `titulo`, `decisao` e `porque` no `arguments`.
+Para registrar uma decisêo a partir do n8n, suba o servidor com `--escrita` e chame `cerebro_registrar_decisao` com `titulo`, `decisao` e `porque` no `arguments`.
 
 ---
 
 ## 3. Bot (Node.js)
 
-Um bot de mensagens que responde perguntas sobre o cérebro. A parte do bot varia por plataforma; a chamada ao servidor é sempre esta função:
+Um bot de mensagens que responde perguntas sobre o cérebro. A parte do bot varia por plataforma; a chamada ao servidor é sempre esta funçêo:
 
 ```js
 // cerebro-cliente.mjs — cliente mínimo do modo HTTP
@@ -104,7 +104,7 @@ export async function chamarFerramenta(nome, argumentos = {}) {
 
 // uso:
 // const contexto = await chamarFerramenta('cerebro_contexto');
-// const achados  = await chamarFerramenta('cerebro_buscar', { consulta: 'reunião empresa x', limite: 3 });
+// const achados  = await chamarFerramenta('cerebro_buscar', { consulta: 'reuniêo empresa x', limite: 3 });
 ```
 
 No handler de mensagem do bot:

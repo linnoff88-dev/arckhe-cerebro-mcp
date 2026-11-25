@@ -1,27 +1,27 @@
-﻿# cerebro-mcp
+ï»¿# cerebro-mcp
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-**MCP** (Model Context Protocol) server that exposes your **second brain** â€” the Markdown folder created by the [astra-2cerebro](https://github.com/linnoff88-dev/astra-2cerebro) kit â€” as tools for any MCP client: **Claude Code, Codex, Claude Desktop, n8n, bots**, and scripts.
+**MCP** (Model Context Protocol) server that exposes your **second brain** ê¢â¬â the Markdown folder created by the [astra-2cerebro](https://github.com/linnoff88-dev/astra-2cerebro) kit ê¢â¬â as tools for any MCP client: **Claude Code, Codex, Claude Desktop, n8n, bots**, and scripts.
 
 One brain. Multiple clients. No copies.
 
-## ðŸ“– User guide
+## ê°Å¸ââ User guide
 
 Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
 
 ```
-                     â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
-  Claude Code â”€â”€â”    â”‚              â”‚
-  Codex â”€â”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â–º â”‚  cerebro-mcp â”‚ â”€â”€â–º ~/meu-cerebro/  (AGENTS.md, contexto/, wiki/, decisoes/ ...)
-  Claude Desktopâ”¤    â”‚   (stdio or  â”‚
-  n8n / bot â”€â”€â”€â”€â”˜    â”‚    HTTP)     â”‚
-                     â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+                     ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
+  Claude Code ê¢ââ¬ê¢ââ¬ê¢âÂ    ê¢ââ              ê¢ââ
+  Codex ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¼ê¢ââ¬ê¢ââ¬ê¢âÂº ê¢ââ  cerebro-mcp ê¢ââ ê¢ââ¬ê¢ââ¬ê¢âÂº ~/meu-cerebro/  (AGENTS.md, contexto/, wiki/, decisoes/ ...)
+  Claude Desktopê¢âÂ¤    ê¢ââ   (stdio or  ê¢ââ
+  n8n / bot ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË    ê¢ââ    HTTP)     ê¢ââ
+                     ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË
 ```
 
 ## Why
 
-The astra-2cerebro kit stores who you are, what you do, your priorities, decisions, projects, and a linked wiki â€” all in Markdown files. This works very well for the agent that opens the folder. But Codex in the terminal, Claude Desktop on your laptop, a workflow in n8n, and a bot on your phone donâ€™t open the folder.
+The astra-2cerebro kit stores who you are, what you do, your priorities, decisions, projects, and a linked wiki ê¢â¬â all in Markdown files. This works very well for the agent that opens the folder. But Codex in the terminal, Claude Desktop on your laptop, a workflow in n8n, and a bot on your phone donê¢â¬â¢t open the folder.
 
 `cerebro-mcp` solves this: it starts an MCP server pointed at the folder, and each client gets access to `cerebro_contexto`, `cerebro_buscar`, `cerebro_ler`, `cerebro_registrar_decisao`, and the other tools. The brain remains just files; what changes is who can read them.
 
@@ -60,7 +60,7 @@ cerebro-mcp [--dir <pasta>] [--escrita] [--http <porta>] [--host <ip>]
 | Transport | `--http <porta>` | stdio |
 | HTTP address | `--host <ip>` | `127.0.0.1` |
 
-Without `--http`, the server speaks MCP over **stdio** â€” this is what Claude Code, Codex, and Claude Desktop use. With `--http`, it starts a **Streamable HTTP** endpoint (`POST /mcp`, no session) for n8n, bots, and scripts on the same machine.
+Without `--http`, the server speaks MCP over **stdio** ê¢â¬â this is what Claude Code, Codex, and Claude Desktop use. With `--http`, it starts a **Streamable HTTP** endpoint (`POST /mcp`, no session) for n8n, bots, and scripts on the same machine.
 
 ## Tools
 
@@ -92,20 +92,20 @@ Once the server is registered, the agent decides on its own when to call each to
 > **Agent:** *(calls `cerebro_prioridades`)* Three, according to `contexto/prioridades.md`: deliver Phase 2 of Project Alfa by the end of October, launch the new website, and reduce the weekly report from 4 hours to 1.
 
 > **You:** Why did we decide to build the site with a static site generator?
-> **Agent:** *(calls `cerebro_buscar("site estÃ¡tico")`, then `cerebro_ler("decisoes/registro.md")`)* On 2026-08-20, you recorded: zero cost and little maintenance; youâ€™d change your mind if you needed a logged-in area.
+> **Agent:** *(calls `cerebro_buscar("site estêÂ¡tico")`, then `cerebro_ler("decisoes/registro.md")`)* On 2026-08-20, you recorded: zero cost and little maintenance; youê¢â¬â¢d change your mind if you needed a logged-in area.
 
-> **You:** Record that weâ€™ll accept Phase 2 with an October deadline.
-> **Agent:** *(server with `--escrita`; calls `cerebro_registrar_decisao`)* Recorded in `decisoes/registro.md` with todayâ€™s date. Would you like me to note the alternatives considered?
+> **You:** Record that weê¢â¬â¢ll accept Phase 2 with an October deadline.
+> **Agent:** *(server with `--escrita`; calls `cerebro_registrar_decisao`)* Recorded in `decisoes/registro.md` with todayê¢â¬â¢s date. Would you like me to note the alternatives considered?
 
 > **You:** What did Company X ask for at the last meeting?
 > **Agent:** *(calls `cerebro_wiki_pagina("empresa-x")`, follows the links to the source)* They approved the scope for Phase 2 and agreed to decide who will review the weekly reports.
 
 ## Security
 
-- **Read-only by default.** Without `--escrita`, write tools arenâ€™t even registered â€” the client canâ€™t see them. And even when theyâ€™re registered, the core checks the flag again before writing.
+- **Read-only by default.** Without `--escrita`, write tools arenê¢â¬â¢t even registered ê¢â¬â the client canê¢â¬â¢t see them. And even when theyê¢â¬â¢re registered, the core checks the flag again before writing.
 - **Only within the folder.** Every path goes through `caminhoSeguro`: resolves, checks the prefix, follows symlinks, and checks again. `../`, absolute paths outside the folder, and links pointing outside it are rejected.
 - **`.env`, `.git`, and `node_modules` are invisible**, even for reading.
-- **HTTP binds to `127.0.0.1`** by default, without authentication. If you expose it on another interface, put an authenticated proxy in front â€” and remember that a brain contains personal data.
+- **HTTP binds to `127.0.0.1`** by default, without authentication. If you expose it on another interface, put an authenticated proxy in front ê¢â¬â and remember that a brain contains personal data.
 - **Nothing leaves the machine.** The server makes no external requests.
 
 Details in **[docs/seguranca.md](docs/seguranca.md)**.
@@ -121,33 +121,33 @@ npm run teste:http  # starts --http on an available port and makes the calls an 
 Actual stdio smoke test result (`node scripts/teste-stdio.mjs`, against `test/fixture`):
 
 ```
-[servidor] [cerebro-mcp] pronto por stdio â€” cÃ©rebro em .../test/fixture (escrita desligada)
-OK  initialize â†’ servidor cerebro-mcp 1.0.0 (protocolo 2025-06-18)
-OK  tools/list â†’ 10 ferramentas: cerebro_contexto, cerebro_prioridades, cerebro_rotas, cerebro_buscar, cerebro_ler, cerebro_projetos, cerebro_conexoes, cerebro_rotinas, cerebro_wiki_indice, cerebro_wiki_pagina
-OK  tools/call cerebro_buscar â†’ 2 resultado(s) para "empresa x":
-OK  tools/call cerebro_rotas â†’ seÃ§Ã£o encontrada
-OK  tools/call cerebro_ler ../../etc/passwd â†’ isError (Erro: Acesso negado: "../../etc/passwd" estÃ¡ fora do cÃ©rebro.)
-OK  resources/list â†’ 27 recursos cerebro://
+[servidor] [cerebro-mcp] pronto por stdio ê¢â¬â cêÂ©rebro em .../test/fixture (escrita desligada)
+OK  initialize ê¢â â servidor cerebro-mcp 1.0.0 (protocolo 2025-06-18)
+OK  tools/list ê¢â â 10 ferramentas: cerebro_contexto, cerebro_prioridades, cerebro_rotas, cerebro_buscar, cerebro_ler, cerebro_projetos, cerebro_conexoes, cerebro_rotinas, cerebro_wiki_indice, cerebro_wiki_pagina
+OK  tools/call cerebro_buscar ê¢â â 2 resultado(s) para "empresa x":
+OK  tools/call cerebro_rotas ê¢â â seêÂ§êÂ£o encontrada
+OK  tools/call cerebro_ler ../../etc/passwd ê¢â â isError (Erro: Acesso negado: "../../etc/passwd" estêÂ¡ fora do cêÂ©rebro.)
+OK  resources/list ê¢â â 27 recursos cerebro://
 ```
 
 With `--escrita`, `tools/list` returns 13 tools (the 10 above plus `cerebro_registrar_decisao`, `cerebro_adicionar_fonte`, and `cerebro_registrar_execucao`). `npm test` covers: search (relevance, accents, wikilinks, ignored folders), reading with traversal/symlink/`.env` blocking, route and priority extraction, projects, connections, routines, wiki, resources, writing blocked without `--escrita` and working with it (on a temporary copy of the fixture).
 
 ## Documentation
 
-- [INSTALAR.md](INSTALAR.md) â€” Claude Code, Codex, Claude Desktop, `.mcp.json`, HTTP, and instructions for an agent to install it on its own.
-- [docs/arquitetura.md](docs/arquitetura.md) â€” how the code is organized.
-- [docs/ferramentas.md](docs/ferramentas.md) â€” each tool with parameters, return value, and example.
-- [docs/seguranca.md](docs/seguranca.md) â€” what is blocked and why.
-- [docs/exemplos.md](docs/exemplos.md) â€” n8n, bot, and site calling the server in HTTP mode.
-- [docs/faq.md](docs/faq.md) â€” frequently asked questions.
+- [INSTALAR.md](INSTALAR.md) ê¢â¬â Claude Code, Codex, Claude Desktop, `.mcp.json`, HTTP, and instructions for an agent to install it on its own.
+- [docs/arquitetura.md](docs/arquitetura.md) ê¢â¬â how the code is organized.
+- [docs/ferramentas.md](docs/ferramentas.md) ê¢â¬â each tool with parameters, return value, and example.
+- [docs/seguranca.md](docs/seguranca.md) ê¢â¬â what is blocked and why.
+- [docs/exemplos.md](docs/exemplos.md) ê¢â¬â n8n, bot, and site calling the server in HTTP mode.
+- [docs/faq.md](docs/faq.md) ê¢â¬â frequently asked questions.
 
 ## Short FAQ
 
-**Do I need the astra-2cerebro kit?** The server reads the structure created by the kit. It starts with any folder containing `AGENTS.md` or `CLAUDE.md`, but the context, wiki, and routines tools expect the kitâ€™s files.
+**Do I need the astra-2cerebro kit?** The server reads the structure created by the kit. It starts with any folder containing `AGENTS.md` or `CLAUDE.md`, but the context, wiki, and routines tools expect the kitê¢â¬â¢s files.
 
 **Can I point two clients to the same brain?** Yes. Each client starts its own server process; they all read the same folder. Simultaneous writing is rare, and the three operations only append text.
 
-**Does the server index anything?** No. Search scans the `.md` files on every call. Itâ€™s instant for brains with hundreds of notes; with thousands, itâ€™s still acceptable.
+**Does the server index anything?** No. Search scans the `.md` files on every call. Itê¢â¬â¢s instant for brains with hundreds of notes; with thousands, itê¢â¬â¢s still acceptable.
 
 **Does it work on Windows?** Yes, with Node 20+. Change the paths in the examples.
 
@@ -155,6 +155,6 @@ More in [docs/faq.md](docs/faq.md).
 
 ## Credits and license
 
-Built for the **[astra-2cerebro](https://github.com/linnoff88-dev/astra-2cerebro)** kit â€” the folder structure, decision format, routines, connections, and wiki come from there. Uses the official `@modelcontextprotocol/sdk`.
+Built for the **[astra-2cerebro](https://github.com/linnoff88-dev/astra-2cerebro)** kit ê¢â¬â the folder structure, decision format, routines, connections, and wiki come from there. Uses the official `@modelcontextprotocol/sdk`.
 
-MIT â€” Copyright (c) 2026 linnoff88-dev.
+MIT ê¢â¬â Copyright (c) 2026 linnoff88-dev.

@@ -1,6 +1,6 @@
 # wiki/
 
-Páginas de conhecimento interligadas, escritas e mantidas pelo agente a partir de `fontes/`. É aqui que as relações aparecem: pessoa ↔ projeto ↔ decisão ↔ reunião.
+Páginas de conhecimento interligadas, escritas e mantidas pelo agente a partir de `fontes/`. É aqui que as relações aparecem: pessoa ↔ projeto ↔ decisêo ↔ reuniêo.
 
 Estrutura mantida pelo `/wiki`:
 
@@ -14,7 +14,7 @@ Convenções:
 
 - Links entre páginas com `[[nome-da-pagina]]`.
 - Cabeçalho de cada página com `atualizado: AAAA-MM-DD` e `fontes:` listando as origens.
-- Fato que muda (número, prazo) leva data ao lado. Fato estável não.
-- Conflito entre fontes é anotado na página, não resolvido em silêncio.
+- Fato que muda (número, prazo) leva data ao lado. Fato estável nêo.
+- Conflito entre fontes é anotado na página, nêo resolvido em silêncio.
 
 Nunca edite `fontes/`. Edite a wiki.

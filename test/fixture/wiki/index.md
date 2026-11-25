@@ -16,4 +16,4 @@ Comece por aqui. Cada linha aponta para uma página.
 
 ## Fontes processadas
 
-- [[2026-09-01-reuniao-empresa-x]] — reunião de alinhamento da fase 2.
+- [[2026-09-01-reuniao-empresa-x]] — reuniêo de alinhamento da fase 2.
