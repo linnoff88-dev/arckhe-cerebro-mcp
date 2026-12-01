@@ -7,9 +7,9 @@
   "author": "linnoff88-dev",
   "repository": {
     "type": "git",
-    "url": "https://github.com/linnoff88-dev/cerebro-mcp.git"
+    "url": "https://github.com/linnoff88-dev/arckhe-cerebro-mcp.git"
   },
-  "homepage": "https://linnoff88-dev.github.io/
+  "homepage": "https://linnoff88-dev.github.io/arckhe-cerebro-mcp/
   "keywords": ["mcp", "model-context-protocol", "segundo-cerebro", "markdown", "claude-code", "codex", "astra-2cerebro"],
   "bin": {
     "cerebro-mcp": "bin/cerebro-mcp.mjs"

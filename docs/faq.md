@@ -46,7 +46,7 @@ SêÂ³ com um proxy autenticado na frente. O servidor nêÂ£o tem autentic
 [CHANGELOG.md](../CHANGELOG.md). A versêÂ£o que o servidor anuncia ao cliente vem do arquivo `VERSION`.
 
 **Posso usar o nêÂºcleo sem MCP?**
-Sim: `import { Cerebro } from '/caminho/cerebro-mcp/src/cerebro.mjs'`, depois `new Cerebro('/caminho/do/cerebro').buscar('termo')`. Sem dependêÂªncia externa.
+Sim: `import { Cerebro } from '/caminho/arckhe-cerebro-mcp/src/cerebro.mjs'`, depois `new Cerebro('/caminho/do/cerebro').buscar('termo')`. Sem dependêÂªncia externa.
 
 **Como contribuo ou reporto um problema?**
-Abra uma issue em https://github.com/linnoff88-dev/cerebro-mcp. Se for um caso de caminho que passou pela verificaêÂ§êÂ£o de seguranêÂ§a, inclua o caminho e o sistema operacional.
+Abra uma issue em https://github.com/linnoff88-dev/arckhe-cerebro-mcp. Se for um caso de caminho que passou pela verificaêÂ§êÂ£o de seguranêÂ§a, inclua o caminho e o sistema operacional.

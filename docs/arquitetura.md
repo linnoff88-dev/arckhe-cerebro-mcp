@@ -36,7 +36,7 @@ test/fixture/              um cérebro pequeno no formato do kit
 
 ## Por que texto e nêo JSON estruturado
 
-As ferramentas devolvem Markdown com o caminho do arquivo em comentário (`<!-- contexto/sobre-mim.md -->`). É o que um modelo lê melhor e o que permite citar a fonte. Quem precisa de dados estruturados (n8n, scripts) usa o núcleo direto (`import { Cerebro } from 'cerebro-mcp/cerebro'`) ou parseia as tabelas Markdown.
+As ferramentas devolvem Markdown com o caminho do arquivo em comentário (`<!-- contexto/sobre-mim.md -->`). É o que um modelo lê melhor e o que permite citar a fonte. Quem precisa de dados estruturados (n8n, scripts) usa o núcleo direto (`import { Cerebro } from 'arckhe-cerebro-mcp/cerebro'`) ou parseia as tabelas Markdown.
 
 ## Transportes
 

@@ -7,7 +7,7 @@ Passo a passo para cada cliente. Em todos os casos vocêÂª precisa de:
 3. **Este repositêÂ³rio clonado** com as dependêÂªncias instaladas. Nos exemplos ele êÂ© `/home/voce/cerebro-mcp`.
 
 ```bash
-git clone https://github.com/linnoff88-dev/cerebro-mcp.git /home/voce/cerebro-mcp
+git clone https://github.com/linnoff88-dev/arckhe-cerebro-mcp.git /home/voce/cerebro-mcp
 cd /home/voce/cerebro-mcp
 npm install
 npm test
@@ -30,13 +30,13 @@ Se aparecer `OK initialize`, `OK tools/list ê¢â â 10 ferramentas` e o
 ### OpêÂ§êÂ£o A ê¢â¬â comando `claude mcp add` (escopo do usuêÂ¡rio)
 
 ```bash
-claude mcp add cerebro -e CEREBRO_DIR=/home/voce/meu-cerebro -- node /home/voce/cerebro-mcp/bin/cerebro-mcp.mjs
+claude mcp add cerebro -e CEREBRO_DIR=/home/voce/meu-cerebro -- node /home/voce/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs
 ```
 
 Com escrita:
 
 ```bash
-claude mcp add cerebro -e CEREBRO_DIR=/home/voce/meu-cerebro -- node /home/voce/cerebro-mcp/bin/cerebro-mcp.mjs --escrita
+claude mcp add cerebro -e CEREBRO_DIR=/home/voce/meu-cerebro -- node /home/voce/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs --escrita
 ```
 
 Conferir e remover:
@@ -58,7 +58,7 @@ Crie `/caminho/do/projeto/.mcp.json`:
   "mcpServers": {
     "cerebro": {
       "command": "node",
-      "args": ["/home/voce/cerebro-mcp/bin/cerebro-mcp.mjs"],
+      "args": ["/home/voce/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs"],
       "env": { "CEREBRO_DIR": "/home/voce/meu-cerebro" }
     }
   }
@@ -76,7 +76,7 @@ Se vocêÂª abre o Claude Code **na pasta do cêÂ©rebro**, nêÂ£o pre
   "mcpServers": {
     "cerebro": {
       "command": "node",
-      "args": ["/home/voce/cerebro-mcp/bin/cerebro-mcp.mjs"]
+      "args": ["/home/voce/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs"]
     }
   }
 }
@@ -91,7 +91,7 @@ Edite `~/.codex/config.toml` e acrescente:
 ```toml
 [mcp_servers.cerebro]
 command = "node"
-args = ["/home/voce/cerebro-mcp/bin/cerebro-mcp.mjs"]
+args = ["/home/voce/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs"]
 
 [mcp_servers.cerebro.env]
 CEREBRO_DIR = "/home/voce/meu-cerebro"
@@ -100,7 +100,7 @@ CEREBRO_DIR = "/home/voce/meu-cerebro"
 Com escrita, adicione `"--escrita"` em `args`:
 
 ```toml
-args = ["/home/voce/cerebro-mcp/bin/cerebro-mcp.mjs", "--escrita"]
+args = ["/home/voce/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs", "--escrita"]
 ```
 
 Reinicie o Codex. As ferramentas aparecem como `cerebro_contexto`, `cerebro_buscar` etc.
@@ -122,7 +122,7 @@ Acrescente (ou mescle com o que jêÂ¡ existe):
   "mcpServers": {
     "cerebro": {
       "command": "node",
-      "args": ["/home/voce/cerebro-mcp/bin/cerebro-mcp.mjs"],
+      "args": ["/home/voce/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs"],
       "env": { "CEREBRO_DIR": "/home/voce/meu-cerebro" }
     }
   }
@@ -160,7 +160,7 @@ AêÂ­ a configuraêÂ§êÂ£o de qualquer cliente fica `"command": "cer
 ## Modo HTTP (n8n, bots, scripts)
 
 ```bash
-CEREBRO_DIR=/home/voce/meu-cerebro node /home/voce/cerebro-mcp/bin/cerebro-mcp.mjs --http 3333
+CEREBRO_DIR=/home/voce/meu-cerebro node /home/voce/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs --http 3333
 ```
 
 Endpoint: `POST http://127.0.0.1:3333/mcp` (Streamable HTTP, sem sessêÂ£o). SaêÂºde: `GET http://127.0.0.1:3333/saude`.
@@ -182,13 +182,13 @@ Se vocêÂª êÂ© um agente (Claude Code, Codex ou outro) e recebeu a tare
 2. **Descubra a pasta do cêÂ©rebro**: êÂ© a pasta que contêÂ©m `AGENTS.md` ou `CLAUDE.md` junto com `contexto/` e `wiki/`. Se o usuêÂ¡rio nêÂ£o disse qual êÂ©, procure em `~/meu-cerebro`, `~/cerebro`, `~/projetos/*/` e pergunte sêÂ³ se nêÂ£o achar.
 3. **Clone e instale**:
    ```bash
-   git clone https://github.com/linnoff88-dev/cerebro-mcp.git ~/cerebro-mcp
+   git clone https://github.com/linnoff88-dev/arckhe-cerebro-mcp.git ~/cerebro-mcp
    cd ~/cerebro-mcp && npm install && npm test
    ```
    Os 42 testes devem passar.
 4. **Valide contra o cêÂ©rebro real**: `node scripts/teste-stdio.mjs <pasta-do-cerebro>`. Todas as linhas devem comeêÂ§ar com `OK`.
 5. **Registre no cliente em uso**:
-   - Claude Code: `claude mcp add cerebro -e CEREBRO_DIR=<pasta-do-cerebro> -- node ~/cerebro-mcp/bin/cerebro-mcp.mjs`
+   - Claude Code: `claude mcp add cerebro -e CEREBRO_DIR=<pasta-do-cerebro> -- node ~/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs`
    - Codex: acrescente a seêÂ§êÂ£o `[mcp_servers.cerebro]` em `~/.codex/config.toml` (modelo acima).
    - Claude Desktop: acrescente `cerebro` em `mcpServers` no `claude_desktop_config.json` (modelo acima), mesclando com o conteêÂºdo existente sem apagar outros servidores.
 6. **Escrita**: sêÂ³ acrescente `--escrita` se o usuêÂ¡rio pediu explicitamente para o agente poder registrar decisêÂµes, fontes ou execuêÂ§êÂµes.

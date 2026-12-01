@@ -3,7 +3,7 @@
 Para clientes que nêo falam stdio — n8n, bots, um site local — suba o servidor em HTTP:
 
 ```bash
-CEREBRO_DIR=/home/voce/meu-cerebro node /home/voce/cerebro-mcp/bin/cerebro-mcp.mjs --http 3333
+CEREBRO_DIR=/home/voce/meu-cerebro node /home/voce/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs --http 3333
 # [cerebro-mcp] HTTP em http://127.0.0.1:3333/mcp (escrita desligada)
 ```
 
@@ -209,7 +209,7 @@ Description=cerebro-mcp (HTTP)
 
 [Service]
 Environment=CEREBRO_DIR=/home/voce/meu-cerebro
-ExecStart=/usr/bin/node /home/voce/cerebro-mcp/bin/cerebro-mcp.mjs --http 3333
+ExecStart=/usr/bin/node /home/voce/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs --http 3333
 Restart=on-failure
 
 [Install]
@@ -220,4 +220,4 @@ WantedBy=default.target
 systemctl --user daemon-reload && systemctl --user enable --now cerebro-mcp
 ```
 
-Ou `pm2 start /home/voce/cerebro-mcp/bin/cerebro-mcp.mjs --name cerebro-mcp -- --http 3333` com `CEREBRO_DIR` no ambiente.
+Ou `pm2 start /home/voce/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs --name cerebro-mcp -- --http 3333` com `CEREBRO_DIR` no ambiente.

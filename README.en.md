@@ -8,7 +8,7 @@ One brain. Multiple clients. No copies.
 
 ## ê°Å¸ââ User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-cerebro-mcp/
 
 ```
                      ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
@@ -30,7 +30,7 @@ The astra-2cerebro kit stores who you are, what you do, your priorities, decisio
 Requires Node.js 20 or higher.
 
 ```bash
-git clone https://github.com/linnoff88-dev/cerebro-mcp.git
+git clone https://github.com/linnoff88-dev/arckhe-cerebro-mcp.git
 cd cerebro-mcp
 npm install
 npm test                      # 42 tests against the fixture in test/fixture
@@ -42,7 +42,7 @@ CEREBRO_DIR=~/meu-cerebro node scripts/teste-stdio.mjs ~/meu-cerebro
 Register with **Claude Code** (one line):
 
 ```bash
-claude mcp add cerebro -e CEREBRO_DIR=/caminho/do/cerebro -- node /caminho/cerebro-mcp/bin/cerebro-mcp.mjs
+claude mcp add cerebro -e CEREBRO_DIR=/caminho/do/cerebro -- node /caminho/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs
 ```
 
 Codex, Claude Desktop, project `.mcp.json`, and HTTP mode: see **[INSTALAR.md](INSTALAR.md)**.
