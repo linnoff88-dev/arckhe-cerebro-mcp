@@ -1,4 +1,4 @@
-[![arckhe-cerebro-mcp — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cerebro-mcp/)
+[![arckhe-cerebro-mcp — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cerebro-mcp/guia/index.html)
 
 # cerebro-mcp
 
