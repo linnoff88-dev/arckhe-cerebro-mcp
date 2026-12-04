@@ -12,8 +12,8 @@ Rotinas ativas e registro de execuções. Criadas por `/rotina`. O `/auditar` us
 
 ## Registro de execuções
 
-Mais recente no topo. Uma linha por execuçêo.
+Mais recente no topo. Uma linha por execução.
 
-| Data e hora | ID | Resultado | Saída produzida | Observaçêo |
+| Data e hora | ID | Resultado | Saída produzida | Observação |
 |---|---|---|---|---|
-| 2026-08-29 09:12 | R1 | ok | fontes/2026-08-29-relatorio-semanal.md | primeira execuçêo |
+| 2026-08-29 09:12 | R1 | ok | fontes/2026-08-29-relatorio-semanal.md | primeira execução |

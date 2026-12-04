@@ -6,5 +6,5 @@ Mais recente no topo.
 
 - Cobertura: 7 domínios em `conexoes.md`, 1 conectado (planilha de receita).
 - Notas órfês: nenhuma.
-- Rotinas com execuçêo registrada: 1 de 1.
-- Próxima açêo: conectar a agenda.
+- Rotinas com execução registrada: 1 de 1.
+- Próxima ação: conectar a agenda.

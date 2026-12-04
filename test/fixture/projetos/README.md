@@ -4,12 +4,12 @@ Um subdiretório por projeto ativo. Cada um começa com um `README.md` que respo
 
 - O que é e por que existe.
 - Estado atual e próximo passo.
-- Onde estêo os entregáveis.
+- Onde estão os entregáveis.
 - Decisões relevantes (link para `decisoes/registro.md`).
 
 Ao criar um projeto, rode `/vincular projetos/<nome> "quando usar"` para que o manual saiba que ele existe. Projeto encerrado vai para `arquivo/`.
 
 ## Índice
 
-| Projeto | Estado | Última atualizaçêo |
+| Projeto | Estado | Última atualização |
 |---|---|---|

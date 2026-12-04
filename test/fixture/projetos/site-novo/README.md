@@ -7,5 +7,5 @@ atualizado: 2026-08-28
 Estado: planejamento. Próximo passo: escolher o modelo da página de serviços.
 
 - O que é: site institucional com página de serviços e formulário de contato.
-- Por que existe: hoje os pedidos chegam por indicaçêo e sem registro.
-- Entregáveis: `fontes/` recebe os rascunhos; a decisêo sobre a plataforma está em `decisoes/registro.md`.
+- Por que existe: hoje os pedidos chegam por indicação e sem registro.
+- Entregáveis: `fontes/` recebe os rascunhos; a decisão sobre a plataforma está em `decisoes/registro.md`.
