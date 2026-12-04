@@ -4,7 +4,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Servidor **MCP** (Model Context Protocol) que expõe o seu **segundo cérebro** — a pasta de Markdown criada pelo kit [astra-2cerebro](https://github.com/linnoff88-dev/astra-2cerebro) — como ferramentas para qualquer cliente MCP: **Claude Code, Codex, Claude Desktop, n8n, bots** e scripts.
+Servidor **MCP** (Model Context Protocol) que expõe o seu **segundo cérebro** — a pasta de Markdown criada pelo kit [astra-2cerebro](https://github.com/linnoff88-dev/arckhe-astra-2cerebro) — como ferramentas para qualquer cliente MCP: **Claude Code, Codex, Claude Desktop, n8n, bots** e scripts.
 
 Um cérebro. Vários clientes. Nenhuma cópia.
 
@@ -157,6 +157,6 @@ Mais em [docs/faq.md](docs/faq.md).
 
 ## Créditos e licença
 
-Construído para o kit **[astra-2cerebro](https://github.com/linnoff88-dev/astra-2cerebro)** — a estrutura de pastas, o formato das decisões, rotinas, conexões e wiki vêm de lá. Usa o SDK oficial `@modelcontextprotocol/sdk`.
+Construído para o kit **[astra-2cerebro](https://github.com/linnoff88-dev/arckhe-astra-2cerebro)** — a estrutura de pastas, o formato das decisões, rotinas, conexões e wiki vêm de lá. Usa o SDK oficial `@modelcontextprotocol/sdk`.
 
 MIT — Copyright (c) 2026 linnoff88-dev.
