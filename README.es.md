@@ -8,7 +8,7 @@ Un cerebro. Varios clientes. Ninguna copia.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/cerebro-mcp/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-cerebro-mcp/guia/es/**
 
 ```
                      ┌──────────────┐
