@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-**MCP** (Model Context Protocol) server that exposes your **second brain** — the Markdown folder created by the [astra-2cerebro](https://github.com/inematds/astra-2cerebro) kit — as tools for any MCP client: **Claude Code, Codex, Claude Desktop, n8n, bots**, and scripts.
+**MCP** (Model Context Protocol) server that exposes your **second brain** — the Markdown folder created by the [astra-2cerebro](https://github.com/linnoff88-dev/arckhe-astra-2cerebro) kit — as tools for any MCP client: **Claude Code, Codex, Claude Desktop, n8n, bots**, and scripts.
 
 One brain. Multiple clients. No copies.
 
@@ -30,7 +30,7 @@ The astra-2cerebro kit stores who you are, what you do, your priorities, decisio
 Requires Node.js 20 or higher.
 
 ```bash
-git clone https://github.com/inematds/cerebro-mcp.git
+git clone https://github.com/linnoff88-dev/arckhe-cerebro-mcp.git
 cd cerebro-mcp
 npm install
 npm test                      # 42 tests against the fixture in test/fixture
@@ -42,7 +42,7 @@ CEREBRO_DIR=~/meu-cerebro node scripts/teste-stdio.mjs ~/meu-cerebro
 Register with **Claude Code** (one line):
 
 ```bash
-claude mcp add cerebro -e CEREBRO_DIR=/caminho/do/cerebro -- node /caminho/cerebro-mcp/bin/cerebro-mcp.mjs
+claude mcp add cerebro -e CEREBRO_DIR=/caminho/do/cerebro -- node /caminho/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs
 ```
 
 Codex, Claude Desktop, project `.mcp.json`, and HTTP mode: see **[INSTALAR.md](INSTALAR.md)**.
@@ -155,6 +155,6 @@ More in [docs/faq.md](docs/faq.md).
 
 ## Credits and license
 
-Built for the **[astra-2cerebro](https://github.com/inematds/astra-2cerebro)** kit — the folder structure, decision format, routines, connections, and wiki come from there. Uses the official `@modelcontextprotocol/sdk`.
+Built for the **[astra-2cerebro](https://github.com/linnoff88-dev/arckhe-astra-2cerebro)** kit — the folder structure, decision format, routines, connections, and wiki come from there. Uses the official `@modelcontextprotocol/sdk`.
 
 MIT — Copyright (c) 2026 linnoff88-dev.

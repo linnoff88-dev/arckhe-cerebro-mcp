@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Servidor **MCP** (Model Context Protocol) que expone tu **segundo cerebro** — la carpeta Markdown creada por el kit [astra-2cerebro](https://github.com/inematds/astra-2cerebro) — como herramientas para cualquier cliente MCP: **Claude Code, Codex, Claude Desktop, n8n, bots** y scripts.
+Servidor **MCP** (Model Context Protocol) que expone tu **segundo cerebro** — la carpeta Markdown creada por el kit [astra-2cerebro](https://github.com/linnoff88-dev/arckhe-astra-2cerebro) — como herramientas para cualquier cliente MCP: **Claude Code, Codex, Claude Desktop, n8n, bots** y scripts.
 
 Un cerebro. Varios clientes. Ninguna copia.
 
@@ -30,7 +30,7 @@ El kit astra-2cerebro guarda quién eres, qué haces, tus prioridades, decisione
 Necesitas Node.js 20 o superior.
 
 ```bash
-git clone https://github.com/inematds/cerebro-mcp.git
+git clone https://github.com/linnoff88-dev/arckhe-cerebro-mcp.git
 cd cerebro-mcp
 npm install
 npm test                      # 42 testes contra a fixture em test/fixture
@@ -42,7 +42,7 @@ CEREBRO_DIR=~/meu-cerebro node scripts/teste-stdio.mjs ~/meu-cerebro
 Registrar en **Claude Code** (una línea):
 
 ```bash
-claude mcp add cerebro -e CEREBRO_DIR=/caminho/do/cerebro -- node /caminho/cerebro-mcp/bin/cerebro-mcp.mjs
+claude mcp add cerebro -e CEREBRO_DIR=/caminho/do/cerebro -- node /caminho/arckhe-cerebro-mcp/bin/cerebro-mcp.mjs
 ```
 
 Codex, Claude Desktop, `.mcp.json` del proyecto y modo HTTP: consulta **[INSTALAR.md](INSTALAR.md)**.
@@ -155,6 +155,6 @@ Más información en [docs/faq.md](docs/faq.md).
 
 ## Créditos y licencia
 
-Creado para el kit **[astra-2cerebro](https://github.com/inematds/astra-2cerebro)** — la estructura de carpetas y los formatos de decisiones, rutinas, conexiones y wiki vienen de allí. Usa el SDK oficial `@modelcontextprotocol/sdk`.
+Creado para el kit **[astra-2cerebro](https://github.com/linnoff88-dev/arckhe-astra-2cerebro)** — la estructura de carpetas y los formatos de decisiones, rutinas, conexiones y wiki vienen de allí. Usa el SDK oficial `@modelcontextprotocol/sdk`.
 
 MIT — Copyright (c) 2026 linnoff88-dev.
