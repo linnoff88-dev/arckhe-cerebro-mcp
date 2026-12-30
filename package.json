@@ -1,4 +1,4 @@
-?{
+{
   "name": "cerebro-mcp",
   "version": "1.0.0",
   "description": "Servidor MCP que expõe um segundo cérebro (pasta Markdown do kit astra-2cerebro) como ferramentas para Claude Code, Codex, Claude Desktop, n8n e bots.",
@@ -9,7 +9,7 @@
     "type": "git",
     "url": "https://github.com/linnoff88-dev/arckhe-cerebro-mcp.git"
   },
-  "homepage": "https://linnoff88-dev.github.io/arckhe-cerebro-mcp/
+  "homepage": "https://linnoff88-dev.github.io/arckhe-cerebro-mcp/",
   "keywords": ["mcp", "model-context-protocol", "segundo-cerebro", "markdown", "claude-code", "codex", "astra-2cerebro"],
   "bin": {
     "cerebro-mcp": "bin/cerebro-mcp.mjs"
